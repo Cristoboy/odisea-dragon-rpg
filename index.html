@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Odisea Dragón</title>
-<meta name="description" content="Página oficial del videojuego Odisea Dragón, un RPG de acción 2.5D con combate en tiempo real hecho en Godot. Presenta a sus tres héroes y sus guardias astrales, explica cómo se juega y qué habilidad despierta cada gema en cada arma, cuenta cómo se hizo y lleva a descargar la demo en itch.io. Abre con la sinopsis y el tráiler, y cierra con las novedades de la versión 0.14. Fondo azul noche con detalles dorados, ilustraciones de los personajes, los puzzles de la puerta del laberinto, un bestiario de enemigos, un reproductor para comparar dos versiones del tema musical y capturas del juego.">
+<meta name="description" content="Página oficial del videojuego Odisea Dragón, un RPG de acción 2.5D con combate en tiempo real hecho en Godot. Presenta a sus tres héroes y sus guardias astrales, explica cómo se juega y qué habilidad despierta cada gema en cada arma, presenta a quienes dan voz a los personajes, con una convocatoria para Ryomi y Jimmy, cuenta cómo se hizo y lleva a descargar la demo en itch.io. Abre con la sinopsis y el tráiler, y cierra con las novedades de la versión 0.14. Fondo azul noche con detalles dorados, ilustraciones de los personajes, los puzzles de la puerta del laberinto, un bestiario de enemigos, un reproductor para comparar dos versiones del tema musical y capturas del juego.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800;900&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
@@ -40,8 +40,9 @@ nav .links{display:flex;gap:18px}
 nav .links a{color:var(--soft);text-decoration:none;font-weight:700;font-size:15px}
 nav .links a:hover{color:var(--gold)}
 nav .btn{min-height:44px;padding:8px 18px;font-size:15px}
-@media(max-width:1365px){nav .links{gap:13px}}
-@media(max-width:1000px){nav .links{display:none}}
+nav .links a{white-space:nowrap}
+@media(max-width:1365px){nav .links{gap:12px}nav .links a{font-size:14.5px}}
+@media(max-width:1250px){nav .links{display:none}}
 
 /* navidad */
 .navidad{position:relative;overflow:hidden;padding:clamp(28px,4vw,48px) max(5vw,16px) 0;background:radial-gradient(ellipse at 72% 60%,#2C68AA 0%,#163468 48%,#0B1430 100%)}
@@ -224,6 +225,49 @@ nav .btn{min-height:44px;padding:8px 18px;font-size:15px}
 .barra i{display:block;height:100%;width:0;background:var(--gold)}
 .tiempo{font-size:13px;color:var(--soft);grid-column:2}
 
+/* voces */
+.elenco{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:32px}
+.voz{text-align:center;display:flex;flex-direction:column;align-items:center}
+.voz .cara{width:min(170px,100%);aspect-ratio:1;border-radius:50%;overflow:hidden;border:3px solid rgba(93,184,255,.5);background:radial-gradient(circle,#2C68AA,#121F45);margin-bottom:14px}
+.voz .cara img{width:100%;height:100%;object-fit:cover}
+.par-cara{position:relative;width:100%;display:flex;justify-content:center}
+.par-cara .nino{position:absolute;left:calc(50% + min(85px,50%) - 34px);bottom:6px;width:84px;height:84px;margin:0;border-radius:50%;overflow:hidden;border:3px solid var(--gold);background:var(--navy);box-shadow:0 8px 20px rgba(0,0,0,.45)}
+.par-cara .nino img{width:100%;height:100%;object-fit:cover}
+.voz .de-nino{margin-top:2px;font-size:15px}
+.voz h3{font-size:24px}
+.voz .quien{margin-top:6px;color:var(--light);font-weight:700}
+.voz.busca .cara{border-color:var(--gold)}
+.voz.busca .quien{color:var(--soft);font-weight:400}
+.voz .falta{margin-top:4px;color:var(--gold);font-weight:700;font-size:15px}
+.meta{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 32px;align-items:center;margin-top:36px;padding-top:28px;border-top:1px solid var(--line)}
+.meta p{font-size:18px;color:var(--light);max-width:62ch}
+.meta b{color:var(--gold)}
+.conv{margin-top:clamp(40px,6vw,72px)}
+.conv>h3{font-size:clamp(26px,3.8vw,38px)}
+.conv>.lead{margin-top:12px}
+.papeles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.papel h4{font:800 24px/1.1 'Rubik',Arial,sans-serif;color:var(--gold);margin:0 0 14px}
+.papel dl{margin:0;display:grid;gap:12px}
+.papel dt{font:700 15px 'Rubik',Arial,sans-serif;color:var(--light)}
+.papel dd{margin:2px 0 0}
+.papel blockquote{margin:10px 0 0;padding-left:16px;border-left:4px solid var(--blue);color:var(--light);font-size:18px}
+.manda{display:grid;gap:10px;margin:28px 0 0;padding-left:22px;max-width:68ch}
+.manda li::marker{color:var(--gold);font-weight:700}
+.manda b{color:var(--light)}
+.correo{margin-top:24px;display:grid;gap:18px}
+.dir{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.dir a{font:800 clamp(20px,5.6vw,28px)/1.2 'Rubik',Arial,sans-serif;overflow-wrap:anywhere;user-select:all}
+.dir button{min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--light);font:700 15px 'Rubik',Arial,sans-serif;cursor:pointer}
+.dir button:hover{border-color:var(--gold)}
+.dir button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.dir span{font-size:15px;color:var(--gold)}
+.envios{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:700px){.envios .btn{width:100%}}
+.ojo b{color:var(--light)}
+.ojo{margin-top:20px;max-width:68ch;font-size:16px}
+@media(max-width:900px){.elenco{grid-template-columns:repeat(2,minmax(0,1fr))}.papeles{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.par-cara .nino{width:64px;height:64px;left:auto;right:-4px;bottom:4px}.meta{grid-template-columns:minmax(0,1fr)}.meta .btn{width:100%}}
+
 /* cómo se hizo */
 .hizo{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(24px,4vw,56px);align-items:center}
 .cifra{font:900 clamp(56px,10vw,112px)/1 'Rubik',Arial,sans-serif;color:var(--gold);margin:14px 0 6px}
@@ -253,7 +297,7 @@ footer{padding:28px max(5vw,16px);text-align:center;font-size:15px;border-top:1p
 <nav>
 <div class="wrap">
 <a class="marca" href="#inicio">Odisea Dragón</a>
-<div class="links"><a href="#trailer">Tráiler</a><a href="#historia">Historia</a><a href="#dibujos">Dibujos</a><a href="#jugar">Cómo se juega</a><a href="#armas">Gemas</a><a href="#puerta">Puzzles</a><a href="#bestiario">Bestiario</a><a href="#musica">Música</a><a href="#hizo">Cómo se hizo</a><a href="#apoya">Apoya</a><a href="#novedades">Novedades</a></div>
+<div class="links"><a href="#trailer">Tráiler</a><a href="#historia">Historia</a><a href="#dibujos">Dibujos</a><a href="#jugar">Cómo se juega</a><a href="#armas">Gemas</a><a href="#puerta">Puzzles</a><a href="#bestiario">Bestiario</a><a href="#musica">Música</a><a href="#voces">Voces</a><a href="#hizo">Cómo se hizo</a><a href="#apoya">Apoya</a><a href="#novedades">Novedades</a></div>
 <a class="btn" href="https://cristoboy.itch.io/odisea-dragon" target="_blank" rel="noopener">Descargar</a>
 </div>
 </nav>
@@ -261,7 +305,7 @@ footer{padding:28px max(5vw,16px);text-align:center;font-size:15px;border-top:1p
 <header id="inicio" class="band azul hero">
 <div class="wrap">
 <div class="pad">
-<h1><img class="logo" src="logo.png" alt="Odisea Dragón: un encuentro inesperado"></h1>
+<h1><img class="logo" src="logo.webp" alt="Odisea Dragón: un encuentro inesperado"></h1>
 <h2 class="gancho">¿Hasta dónde llegarías para encontrar a los tuyos?</h2>
 <p class="lead">Tobal fue abandonado en un río y sueña con ser un héroe para encontrar a sus padres. Ryomi dejó la escuela de héroes para buscar a su hermano perdido. Elian la siguió, pero esconde un oscuro secreto.</p>
 <p class="lead">Un encuentro inesperado los une frente a un laberinto lleno de jabalíes zombi y otras criaturas. A cada uno lo protege un espíritu, su guardia astral, y para abrirse paso van a necesitarse los tres.</p>
@@ -271,12 +315,12 @@ footer{padding:28px max(5vw,16px);text-align:center;font-size:15px;border-top:1p
 <a class="btn sec" href="#novedades">Ver las actualizaciones</a>
 </div>
 <p class="genero">RPG de acción 2.5D con combate en tiempo real, hecho en México.</p>
-<p class="aviso"><b>Demo en acceso anticipado para Android.</b> Es una versión temprana y sigue creciendo: lo que encuentres al jugarla ayuda a mejorarla.</p>
+<p class="aviso"><b>Demo en acceso anticipado para Android y Windows.</b> También puedes probar el Coliseo en tu navegador. Es una versión temprana y sigue creciendo: lo que encuentres al jugarla ayuda a mejorarla.</p>
 </div>
 <div class="trio" aria-hidden="true">
-<img class="lado r" src="portada-ryomi.png" alt="">
-<img class="t" src="portada-tobal.png" alt="">
-<img class="lado e" src="portada-elian.png" alt="">
+<img class="lado r" src="portada-ryomi.webp" alt="">
+<img class="t" src="portada-tobal.webp" alt="">
+<img class="lado e" src="portada-elian.webp" alt="">
 </div>
 </div>
 </header>
@@ -326,7 +370,7 @@ footer{padding:28px max(5vw,16px);text-align:center;font-size:15px;border-top:1p
 <p class="lead" style="margin-top:14px">Controlas a un héroe y cambias a otro al instante. Los otros dos pelean a tu lado con su propia inteligencia. Tobal pega fuerte de cerca, Ryomi aguanta y protege, y Elian ataca de lejos.</p>
 
 <div class="fila">
-<img class="hud" src="barras.png" alt="Barras de Tobal en el juego: su retrato rodeado por el arco de Adrenalina, nivel 5, barra roja de vida, segmentos amarillos de BAT y barra azul de MP">
+<img class="hud" src="barras.webp" alt="Barras de Tobal en el juego: su retrato rodeado por el arco de Adrenalina, nivel 5, barra roja de vida, segmentos amarillos de BAT y barra azul de MP">
 <div>
 <h3 style="font-size:26px">Las barras de cada héroe</h3>
 <div class="barras">
@@ -377,47 +421,47 @@ footer{padding:28px max(5vw,16px);text-align:center;font-size:15px;border-top:1p
 <p class="lead" style="margin-top:14px">Solo las armas especiales llevan gemas: la espada de madera de Tobal, el escudo de Ryomi y el arco de Elian. Cada gema les da MP y despierta habilidades que lo gastan.</p>
 <p class="lead" style="margin-top:10px">En nivel 10, al escudo y al arco les cabe una sola. Jimmy puede cambiarla, pero la que sacas se destruye: piensa bien cuál pones.</p>
 <div class="arma">
-<div class="pieza"><div class="brillo"><img src="arma-espada.png" alt="Brote, la espada de madera de Tobal, con espirales talladas y una gema azul en la guarda" loading="lazy"></div><h3>Tobal</h3><p class="con">Brote, su espada de madera</p></div>
+<div class="pieza"><div class="brillo"><img src="arma-espada.webp" alt="Brote, la espada de madera de Tobal, con espirales talladas y una gema azul en la guarda" loading="lazy"></div><h3>Tobal</h3><p class="con">Brote, su espada de madera</p></div>
 <div>
 <p class="nota">Su espada de madera <b>despierta sus gemas por sí sola</b>, sin pasar por la forja. Las de acero no llevan gema.</p>
 <div class="poderes par">
-<div class="poder con-clip"><video class="clip" src="clip-cura.mp4" poster="clip-cura.jpg" muted loop playsinline preload="none" aria-label="Tobal levanta su espada de madera y una onda verde cubre el suelo de pasto; Ryomi y Tobal recuperan vida"></video><div><p class="con-gema"><img src="gema-vital.png" alt="" loading="lazy">Gema de Vida · nivel 5</p><h4>Pasto mágico</h4><p>Con L2 + L3, Tobal levanta la espada y brota un círculo de pasto que cura a todos los que estén dentro. En el celular, toca el centro de su rueda.</p></div></div>
-<div class="poder con-clip"><video class="clip" src="clip-viento.mp4" poster="clip-viento.jpg" muted loop playsinline preload="none" aria-label="Tobal gira con viento turquesa, atrae a tres jabalíes y los lanza lejos"></video><div><p class="con-gema"><img src="gema-viento.png" alt="" loading="lazy">Gema de Viento · nivel 10</p><h4>Remolino</h4><p>Mantén cargado el corte circular y el viento jala a los enemigos hacia Tobal. Al soltar, el golpe los manda lejos.</p></div></div>
+<div class="poder con-clip"><video class="clip" src="clip-cura.mp4" poster="clip-cura.jpg" muted loop playsinline preload="none" aria-label="Tobal levanta su espada de madera y una onda verde cubre el suelo de pasto; Ryomi y Tobal recuperan vida"></video><div><p class="con-gema"><img src="gema-vital.webp" alt="" loading="lazy">Gema de Vida · nivel 5</p><h4>Pasto mágico</h4><p>Con L2 + L3, Tobal levanta la espada y brota un círculo de pasto que cura a todos los que estén dentro. En el celular, toca el centro de su rueda.</p></div></div>
+<div class="poder con-clip"><video class="clip" src="clip-viento.mp4" poster="clip-viento.jpg" muted loop playsinline preload="none" aria-label="Tobal gira con viento turquesa, atrae a tres jabalíes y los lanza lejos"></video><div><p class="con-gema"><img src="gema-viento.webp" alt="" loading="lazy">Gema de Viento · nivel 10</p><h4>Remolino</h4><p>Mantén cargado el corte circular y el viento jala a los enemigos hacia Tobal. Al soltar, el golpe los manda lejos.</p></div></div>
 </div>
 <div class="poderes par">
-<div class="poder"><img class="ico" src="gema-vital.png" alt="" loading="lazy"><div><p class="con-gema"><img src="gema-vital.png" alt="" loading="lazy">Gema de Vida</p><h4>Una segunda oportunidad</h4><p>Si Tobal cae y aún le queda MP, la espada lo gasta todo para levantarlo. Mientras más MP guardes, más vida recupera. Una vez por combate.</p></div></div>
-<div class="poder"><img class="ico" src="poder-rafaga.png" alt="" loading="lazy"><div><p class="con-gema"><img src="gema-viento.png" alt="" loading="lazy">Gema de Viento · nivel 10</p><h4>Ráfaga</h4><p>Sus golpes normales dejan una estela turquesa y empujan más. Los cargados sueltan viento que daña y corta el ataque que el enemigo preparaba.</p></div></div>
+<div class="poder"><img class="ico" src="gema-vital.webp" alt="" loading="lazy"><div><p class="con-gema"><img src="gema-vital.webp" alt="" loading="lazy">Gema de Vida</p><h4>Una segunda oportunidad</h4><p>Si Tobal cae y aún le queda MP, la espada lo gasta todo para levantarlo. Mientras más MP guardes, más vida recupera. Una vez por combate.</p></div></div>
+<div class="poder"><img class="ico" src="poder-rafaga.webp" alt="" loading="lazy"><div><p class="con-gema"><img src="gema-viento.webp" alt="" loading="lazy">Gema de Viento · nivel 10</p><h4>Ráfaga</h4><p>Sus golpes normales dejan una estela turquesa y empujan más. Los cargados sueltan viento que daña y corta el ataque que el enemigo preparaba.</p></div></div>
 </div>
 </div>
 </div>
 <div class="arma">
-<div class="pieza"><div class="brillo"><img src="arma-escudo.png" alt="Escudo redondo de Ryomi con un dragón dorado" loading="lazy"></div><h3>Ryomi</h3><p class="con">Su escudo del dragón</p></div>
+<div class="pieza"><div class="brillo"><img src="arma-escudo.webp" alt="Escudo redondo de Ryomi con un dragón dorado" loading="lazy"></div><h3>Ryomi</h3><p class="con">Su escudo del dragón</p></div>
 <div>
 <p class="nota">Ryomi pelea en varias posturas, y la gema de su escudo <b>le da poder a una de ellas</b>.</p>
 <div class="poderes par">
-<div class="poder con-clip"><video class="clip" src="clip-hielo.mp4" poster="clip-hielo.jpg" muted loop playsinline preload="none" aria-label="Ryomi se cubre y queda congelada entre cristales; dos jabalíes la golpean sin moverla y el hielo estalla y los congela"></video><div><p class="con-gema"><img src="gema-agua.png" alt="" loading="lazy">Gema de Agua · postura Ancla</p><h4>Barrera de hielo</h4><p>Al cubrirse queda congelada y clavada en su lugar: nada le hace daño ni la mueve. Cuando suelta la defensa, el hielo estalla y congela a los enemigos pegados.</p></div></div>
-<div class="poder con-clip"><video class="clip" src="clip-fuego.mp4" poster="clip-fuego.jpg" muted loop playsinline preload="none" aria-label="Ryomi golpea con el escudo en llamas a un jabalí; el segundo golpe lo hace explotar y prende a los de junto"></video><div><p class="con-gema"><img src="gema-fuego.png" alt="" loading="lazy">Gema de Fuego · postura Ataque</p><h4>Enciende y revienta</h4><p>El primer golpe con el escudo prende al enemigo. El siguiente hace estallar ese fuego, lo aturde y prende a los que estén cerca.</p></div></div>
+<div class="poder con-clip"><video class="clip" src="clip-hielo.mp4" poster="clip-hielo.jpg" muted loop playsinline preload="none" aria-label="Ryomi se cubre y queda congelada entre cristales; dos jabalíes la golpean sin moverla y el hielo estalla y los congela"></video><div><p class="con-gema"><img src="gema-agua.webp" alt="" loading="lazy">Gema de Agua · postura Ancla</p><h4>Barrera de hielo</h4><p>Al cubrirse queda congelada y clavada en su lugar: nada le hace daño ni la mueve. Cuando suelta la defensa, el hielo estalla y congela a los enemigos pegados.</p></div></div>
+<div class="poder con-clip"><video class="clip" src="clip-fuego.mp4" poster="clip-fuego.jpg" muted loop playsinline preload="none" aria-label="Ryomi golpea con el escudo en llamas a un jabalí; el segundo golpe lo hace explotar y prende a los de junto"></video><div><p class="con-gema"><img src="gema-fuego.webp" alt="" loading="lazy">Gema de Fuego · postura Ataque</p><h4>Enciende y revienta</h4><p>El primer golpe con el escudo prende al enemigo. El siguiente hace estallar ese fuego, lo aturde y prende a los que estén cerca.</p></div></div>
 </div>
 <div class="poderes">
-<div class="poder"><img class="ico" src="poder-defensiva.png" alt="" loading="lazy"><div><p class="con-gema"><img src="gema-tierra.png" alt="" loading="lazy">Gema de Tierra · postura Defensiva</p><h4>Escudo de tierra</h4><p>Recibe menos daño y tardan más en romper su Guardia. Cubierta, aguanta hasta los ataques rojos del jabalí: le hacen la mitad del daño y no la aturden.</p></div></div>
-<div class="poder"><img class="ico" src="gema-agua.png" alt="" loading="lazy"><div><p class="con-gema"><img src="gema-agua.png" alt="" loading="lazy">Gema de Agua</p><h4>Escarcha</h4><p>El escudo lanzado y la bofetada enfrían al enemigo y lo vuelven lento. Si lo cargas y luego le das una bofetada, se congela.</p></div></div>
-<div class="poder"><img class="ico" src="gema-fuego.png" alt="" loading="lazy"><div><p class="con-gema"><img src="gema-fuego.png" alt="" loading="lazy">Gema de Fuego</p><h4>Rastro de llamas</h4><p>Su carga deja una línea de fuego en el suelo. Y si un enemigo en llamas golpea su escudo, el fuego le estalla a él.</p></div></div>
+<div class="poder"><img class="ico" src="poder-defensiva.webp" alt="" loading="lazy"><div><p class="con-gema"><img src="gema-tierra.webp" alt="" loading="lazy">Gema de Tierra · postura Defensiva</p><h4>Escudo de tierra</h4><p>Recibe menos daño y tardan más en romper su Guardia. Cubierta, aguanta hasta los ataques rojos del jabalí: le hacen la mitad del daño y no la aturden.</p></div></div>
+<div class="poder"><img class="ico" src="gema-agua.webp" alt="" loading="lazy"><div><p class="con-gema"><img src="gema-agua.webp" alt="" loading="lazy">Gema de Agua</p><h4>Escarcha</h4><p>El escudo lanzado y la bofetada enfrían al enemigo y lo vuelven lento. Si lo cargas y luego le das una bofetada, se congela.</p></div></div>
+<div class="poder"><img class="ico" src="gema-fuego.webp" alt="" loading="lazy"><div><p class="con-gema"><img src="gema-fuego.webp" alt="" loading="lazy">Gema de Fuego</p><h4>Rastro de llamas</h4><p>Su carga deja una línea de fuego en el suelo. Y si un enemigo en llamas golpea su escudo, el fuego le estalla a él.</p></div></div>
 </div>
 </div>
 </div>
 <div class="arma">
-<div class="pieza"><div class="brillo"><img src="arma-arco.png" alt="Arco de madera de Elian" loading="lazy"></div><h3>Elian</h3><p class="con">Su arco</p></div>
+<div class="pieza"><div class="brillo"><img src="arma-arco.webp" alt="Arco de madera de Elian" loading="lazy"></div><h3>Elian</h3><p class="con">Su arco</p></div>
 <div>
 <p class="nota">La gema que pongas decide <b>qué flecha especial</b> dispara, y su carcaj se pinta de ese color. Jimmy te fabrica cada tipo una sola vez y es tuyo para siempre. Sin MP, Elian vuelve a sus flechas blancas.</p>
 <div class="poderes">
-<div class="poder con-clip"><video class="clip" src="clip-flecha-fuego.mp4" poster="clip-flecha-fuego.jpg" muted loop playsinline preload="none" aria-label="Elian dispara una flecha en llamas que estalla al dar en un jabalí"></video><div><p class="con-gema"><img src="gema-fuego.png" alt="" loading="lazy">Gema de Fuego</p><h4>Flecha de fuego</h4><p>Prende al enemigo, que se sigue quemando unos segundos.</p></div></div>
-<div class="poder con-clip"><video class="clip" src="clip-flecha-veneno.mp4" poster="clip-flecha-veneno.jpg" muted loop playsinline preload="none" aria-label="Elian dispara una flecha verde que cubre de veneno a un jabalí"></video><div><p class="con-gema"><img src="gema-agua.png" alt="" loading="lazy">Gema de Agua</p><h4>Flecha de veneno</h4><p>Le quita vida poco a poco durante más tiempo que el fuego.</p></div></div>
-<div class="poder con-clip"><video class="clip" src="clip-flecha-paralizante.mp4" poster="clip-flecha-paralizante.jpg" muted loop playsinline preload="none" aria-label="Una flecha amarilla envuelve a un jabalí en rayos que se clavan en el suelo"></video><div><p class="con-gema"><img src="gema-tierra.png" alt="" loading="lazy">Gema de Tierra</p><h4>Flecha paralizante</h4><p>Vuelve lento al enemigo. Si le aciertas tres seguidas, los rayos lo clavan al suelo y lo dejan paralizado.</p></div></div>
+<div class="poder con-clip"><video class="clip" src="clip-flecha-fuego.mp4" poster="clip-flecha-fuego.jpg" muted loop playsinline preload="none" aria-label="Elian dispara una flecha en llamas que estalla al dar en un jabalí"></video><div><p class="con-gema"><img src="gema-fuego.webp" alt="" loading="lazy">Gema de Fuego</p><h4>Flecha de fuego</h4><p>Prende al enemigo, que se sigue quemando unos segundos.</p></div></div>
+<div class="poder con-clip"><video class="clip" src="clip-flecha-veneno.mp4" poster="clip-flecha-veneno.jpg" muted loop playsinline preload="none" aria-label="Elian dispara una flecha verde que cubre de veneno a un jabalí"></video><div><p class="con-gema"><img src="gema-agua.webp" alt="" loading="lazy">Gema de Agua</p><h4>Flecha de veneno</h4><p>Le quita vida poco a poco durante más tiempo que el fuego.</p></div></div>
+<div class="poder con-clip"><video class="clip" src="clip-flecha-paralizante.mp4" poster="clip-flecha-paralizante.jpg" muted loop playsinline preload="none" aria-label="Una flecha amarilla envuelve a un jabalí en rayos que se clavan en el suelo"></video><div><p class="con-gema"><img src="gema-tierra.webp" alt="" loading="lazy">Gema de Tierra</p><h4>Flecha paralizante</h4><p>Vuelve lento al enemigo. Si le aciertas tres seguidas, los rayos lo clavan al suelo y lo dejan paralizado.</p></div></div>
 </div>
 </div>
 </div>
 <div class="gariel panel">
-<img src="gema-agua.png" alt="Gema de Agua" loading="lazy">
+<img src="gema-agua.webp" alt="Gema de Agua" loading="lazy">
 <div><p class="sello">Próximamente</p><h3>La Gema de Agua en el báculo de Gariel</h3><p>Sanará a tus aliados, y dañará y congelará a los enemigos. Gariel todavía no está en la demo.</p></div>
 </div>
 </div>
@@ -446,12 +490,12 @@ footer{padding:28px max(5vw,16px);text-align:center;font-size:15px;border-top:1p
 <p class="ceja">Bestiario</p>
 <h2>Las criaturas del laberinto</h2>
 <div class="bichos">
-<article class="bicho panel"><div class="fig"><img src="jabali.png" alt="Jabalí café con ojos verdes brillantes, grietas verdes en el lomo y dos estacas clavadas" loading="lazy"></div><h3>Jabalí pequeño</h3><p class="tipo">Rápido y terco</p><p>Carga contra ti, da <b>cornadas</b> y mordidas, y patea hacia atrás si lo rodeas.</p></article>
-<article class="bicho panel"><div class="fig"><img src="avispa.png" alt="Avispa gigante café con franjas verdes brillantes, aguijón verde y veneno goteando" loading="lazy"></div><h3>Avispa gigante</h3><p class="tipo">Rápida y venenosa</p><p>Te lanza <b>veneno de lejos</b> y su piquete es una <b>embestida larga</b> que te atraviesa.</p></article>
-<article class="bicho panel"><div class="fig"><img src="escarabajo.png" alt="Escarabajo acorazado azul oscuro con cuernos, púas cafés y grietas verdes brillantes" loading="lazy"></div><h3>Escarabajo acorazado</h3><p class="tipo">Duro de romper</p><p>Se hace <b>bolita</b> para defenderse, sacude las alas o <b>embiste girando</b>, y a ratos vuela.</p></article>
+<article class="bicho panel"><div class="fig"><img src="jabali.webp" alt="Jabalí café con ojos verdes brillantes, grietas verdes en el lomo y dos estacas clavadas" loading="lazy"></div><h3>Jabalí pequeño</h3><p class="tipo">Rápido y terco</p><p>Carga contra ti, da <b>cornadas</b> y mordidas, y patea hacia atrás si lo rodeas.</p></article>
+<article class="bicho panel"><div class="fig"><img src="avispa.webp" alt="Avispa gigante café con franjas verdes brillantes, aguijón verde y veneno goteando" loading="lazy"></div><h3>Avispa gigante</h3><p class="tipo">Rápida y venenosa</p><p>Te lanza <b>veneno de lejos</b> y su piquete es una <b>embestida larga</b> que te atraviesa.</p></article>
+<article class="bicho panel"><div class="fig"><img src="escarabajo.webp" alt="Escarabajo acorazado azul oscuro con cuernos, púas cafés y grietas verdes brillantes" loading="lazy"></div><h3>Escarabajo acorazado</h3><p class="tipo">Duro de romper</p><p>Se hace <b>bolita</b> para defenderse, sacude las alas o <b>embiste girando</b>, y a ratos vuela.</p></article>
 </div>
 <div class="jefe panel">
-<img src="jefe.png" alt="Jabalí zombi grande, gris, de frente, con grietas verdes brillantes, colmillos, una cicatriz en el ojo y estacas clavadas en el lomo" loading="lazy">
+<img src="jefe.webp" alt="Jabalí zombi grande, gris, de frente, con grietas verdes brillantes, colmillos, una cicatriz en el ojo y estacas clavadas en el lomo" loading="lazy">
 <div>
 <p class="ceja">El jefe final</p>
 <h3 style="font-size:clamp(26px,4vw,38px)">Jabalí zombi grande</h3>
@@ -488,7 +532,52 @@ footer{padding:28px max(5vw,16px);text-align:center;font-size:15px;border-top:1p
 </div>
 </section>
 
-<section id="hizo" class="band azul">
+<section id="voces" class="band azul">
+<div class="wrap">
+<p class="ceja">Las voces</p>
+<h2>¿Quién les da voz?</h2>
+<p class="lead" style="margin-top:14px">Cristóbal Orellana, creador del juego y actor de doblaje, les da voz a Tobal y a Elian. Las de Ryomi y Jimmy son provisionales, hechas con inteligencia artificial, mientras encontramos a sus actores.</p>
+<div class="elenco">
+<article class="voz"><div class="par-cara"><div class="cara"><img src="tobal.webp" alt="Tobal" style="object-position:50% 0;transform:scale(1.75);transform-origin:57% 9%" loading="lazy"></div><div class="nino"><img src="foto-tobal.webp" alt="Cristóbal Orellana de niño" loading="lazy"></div></div><h3>Tobal</h3><p class="quien">Cristóbal Orellana</p><p class="de-nino">En la foto, Cristóbal de niño</p></article>
+<article class="voz"><div class="cara"><img src="elian.webp" alt="Elian" style="object-position:50% 0;transform:scale(1.9);transform-origin:62% 3%" loading="lazy"></div><h3>Elian</h3><p class="quien">Cristóbal Orellana</p></article>
+<article class="voz busca"><div class="cara"><img src="ryomi.webp" alt="Ryomi" style="object-position:50% 0;transform:scale(1.9);transform-origin:60% 12%" loading="lazy"></div><h3>Ryomi</h3><p class="quien">Voz provisional, hecha con IA</p><p class="falta">Buscamos su voz</p></article>
+<article class="voz busca"><div class="cara"><img src="jimmy.jpg" alt="Jimmy, el herrero esqueleto" style="object-position:50% 6%;transform:scale(1.35);transform-origin:38% 20%" loading="lazy"></div><h3>Jimmy</h3><p class="quien">Voz provisional, hecha con IA</p><p class="falta">Buscamos su voz</p></article>
+</div>
+<div class="meta">
+<p>Cuando juntemos los recursos suficientes, <b>contrataremos actores de voz reales</b> para los personajes que faltan. Cada apoyo en Ko-fi nos acerca.</p>
+<a class="btn" href="https://ko-fi.com/s/7607f887bc" target="_blank" rel="noopener">Apoya en Ko-fi</a>
+</div>
+<div id="convocatoria" class="conv">
+<h3>Convocatoria: propón tu voz</h3>
+<p class="lead">Buscamos las voces de Ryomi y de Jimmy. Si crees que una es la tuya, queremos escucharte.</p>
+<div class="papeles">
+<article class="papel panel"><h4>Ryomi</h4><dl>
+<div><dt>Quién es</dt><dd>Tiene 16 años. Dejó la escuela de héroes para buscar a su hermano perdido, Gariel. Es tenaz, disciplinada y la que protege al grupo.</dd></div>
+<div><dt>Cómo suena</dt><dd>Firme y segura: da órdenes sin necesidad de gritar. Cuando algo le preocupa, intenta que no se le note.</dd></div>
+<div><dt>Frases para tu prueba</dt><dd><blockquote>Basta de charla. Elian, guíanos. Tobal, cubre la retaguardia. Jimmy... no te atrases.</blockquote><blockquote>Estoy bien. Solo... déjenme respirar un momento.</blockquote></dd></div>
+</dl></article>
+<article class="papel panel"><h4>Jimmy</h4><dl>
+<div><dt>Quién es</dt><dd>Era el herrero del pueblo, hasta que lo convirtieron en esqueleto. Los héroes lo salvaron, y ahora les mejora las armas en su forja.</dd></div>
+<div><dt>Cómo suena</dt><dd>Amistoso, un poco ronco y de humor seco. Está cansado, pero agradecido: se burla sin ser cruel y siempre suena vivo.</dd></div>
+<div><dt>Frases para tu prueba</dt><dd><blockquote>Sí, técnicamente todos los esqueletos con lengua podemos hablar, pero la mayoría solo dice cosas sin chiste. Yo soy más interesante.</blockquote><blockquote>Vine a avisarles: ¡la forja ya está lista y está que arde!</blockquote></dd></div>
+</dl></article>
+</div>
+<ol class="manda">
+<li><b>Elige a tu personaje.</b></li>
+<li><b>Graba sus dos frases</b> en un solo audio, con tu voz y sin música ni efectos.</li>
+<li><b>Mándanos el audio</b> por correo y escribe en el asunto para qué personaje es.</li>
+</ol>
+<div class="correo panel">
+<div class="dir"><a href="mailto:novolum@gmail.com?subject=Prueba%20de%20voz">novolum@gmail.com</a><button type="button" id="copiar">Copiar correo</button><span id="copiado" role="status"></span></div>
+<div class="envios"><a class="btn" href="mailto:novolum@gmail.com?subject=Prueba%20de%20voz%3A%20Ryomi">Enviar prueba de Ryomi</a><a class="btn" href="mailto:novolum@gmail.com?subject=Prueba%20de%20voz%3A%20Jimmy">Enviar prueba de Jimmy</a></div>
+</div>
+<p class="ojo"><b>¿Tienes menos de 18 años?</b> También puedes participar. Pídele a tu mamá, a tu papá o a tu tutor que mande el audio desde su propio correo y escriba que te da permiso. No incluyan tu escuela, tu dirección, tu teléfono ni fotos. Le contestaremos a esa persona adulta.</p>
+<p class="ojo">Mandar tu prueba no asegura el papel. La contratación depende de que juntemos los recursos.</p>
+</div>
+</div>
+</section>
+
+<section id="hizo" class="band oscuro">
 <div class="wrap">
 <div class="hizo">
 <div>
@@ -497,22 +586,22 @@ footer{padding:28px max(5vw,16px);text-align:center;font-size:15px;border-top:1p
 <p class="cifra">$5,680</p>
 <p class="lead">pesos en herramientas. Un creador y su equipo de agentes de inteligencia artificial, sin un estudio detrás.</p>
 <div class="puntos" style="margin-top:28px">
-<div class="punto"><h3>Dirección creativa</h3><p>Historia, diseño y voces a cargo de Cristóbal Orellana, actor de doblaje.</p></div>
+<div class="punto"><h3>Dirección creativa</h3><p>Historia y diseño a cargo de Cristóbal Orellana, actor de doblaje, que también les da voz a Tobal y a Elian.</p></div>
 <div class="punto"><h3>Un equipo de IA</h3><p>Agentes de IA programan, animan y prueban, cada uno con su tarea.</p></div>
 <div class="punto"><h3>Motor Godot</h3><p>Escenarios 3D con personajes en sprites 2D.</p></div>
-<div class="punto"><h3>Próximamente: voces reales</h3><p>Los personajes tendrán voces de actores de doblaje en una versión futura.</p></div>
+<div class="punto"><h3>Voces reales</h3><p>Dos héroes ya tienen la suya y buscamos las que faltan. <a href="#voces">Conoce a las voces del juego</a>.</p></div>
 </div>
 </div>
 <img class="foto marco" src="cristobal.jpg" alt="Cristóbal Orellana con audífonos frente al micrófono en su estudio de doblaje">
 </div>
 <div class="editor">
-<img src="editor.png" alt="Editor de los controles táctiles de Odisea Dragón, con retratos, barras, joystick y botones de ataque">
+<img src="editor.webp" alt="Editor de los controles táctiles de Odisea Dragón, con retratos, barras, joystick y botones de ataque">
 <p>Hasta las herramientas son propias: este editor sirve para acomodar a mano los controles táctiles del celular.</p>
 </div>
 </div>
 </section>
 
-<section id="apoya" class="band oscuro">
+<section id="apoya" class="band azul">
 <div class="wrap apoya">
 <div>
 <p class="ceja">Únete a la aventura</p>
@@ -537,7 +626,7 @@ footer{padding:28px max(5vw,16px);text-align:center;font-size:15px;border-top:1p
 <div class="wrap">
 <div class="texto">
 <h2>¡Feliz 2027!</h2>
-<p class="lead">Empezamos el año con la versión 0.14: la cura de Tobal, hielo y fuego en el escudo de Ryomi, y una flecha para cada gema de Elian. Descárgala gratis en tu Android.</p>
+<p class="lead">Empezamos el año con la versión 0.14: la cura de Tobal, hielo y fuego en el escudo de Ryomi, y una flecha para cada gema de Elian. Descárgala gratis en tu Android o en tu PC con Windows.</p>
 <div class="acciones">
 <a class="btn" href="https://cristoboy.itch.io/odisea-dragon" target="_blank" rel="noopener">Descarga la demo</a>
 <a class="btn sec" href="#novedades">Ver las novedades</a>
@@ -551,7 +640,7 @@ footer{padding:28px max(5vw,16px);text-align:center;font-size:15px;border-top:1p
 <div class="wrap">
 <p class="ceja">Versión 0.14 · Enero de 2027</p>
 <h2>Lo nuevo en Odisea Dragón</h2>
-<p class="lead" style="margin-top:14px">Todo esto ya viene en la demo para Android que está en itch.io. La versión web trae solo el Coliseo.</p>
+<p class="lead" style="margin-top:14px">Todo esto ya viene en la demo de itch.io, que ahora también se descarga para Windows. En el navegador puedes jugar solo el Coliseo.</p>
 <div class="grupos">
 <div class="panel"><h4>Gemas y armas</h4><ul>
 <li><b>Solo las armas especiales llevan gemas.</b> El escudo de Ryomi y el arco de Elian abren su primera ranura en nivel 10; las espadas de acero ya no llevan.</li>
@@ -589,7 +678,7 @@ footer{padding:28px max(5vw,16px);text-align:center;font-size:15px;border-top:1p
 <div class="panel"><h4>Libro, menús y teclado</h4><ul>
 <li><b>El libro</b> muestra cada descripción hasta que la eliges, y tiene una pestaña de Platillos.</li>
 <li><b>Tobal felicita a Ryomi</b> cuando descubres todos los ataques de un enemigo.</li>
-<li><b>Modo Coliseo:</b> ahora tiene un candado. Te toca averiguar cómo se abre.</li>
+<li><b>Modo Coliseo:</b> ahora hay más enemigos. En la demo descargable tiene un candado, y te toca averiguar cómo se abre.</li>
 <li><b>Teclado más cómodo:</b> Shift fija la mira, Bloq Mayús cubre, Q lanza la técnica y C cambia de héroe. R, T y E son los dotes de Ryomi, Tobal y Elian.</li>
 </ul></div>
 </div>
@@ -680,9 +769,9 @@ footer{padding:28px max(5vw,16px);text-align:center;font-size:15px;border-top:1p
 <script>
 {
 const heroes=[
-{n:'Tobal',e:'13 años',img:'tobal.png',alt:'Tobal, de cabello azul y capa roja, con su espada de madera',h:'Fue abandonado en un río y quiere ser un héroe para encontrar a sus padres.',c:'Impulsivo y valiente: se lanza sin pensar.',p:'Rápido y agresivo cuerpo a cuerpo con Brote, su espada de madera, que despierta sus propias gemas.',g:'León Estelar',el:'Luz',ge:'Lo vuelve más rápido y recupera su energía de ataque al doble.',gi:'guardia-leon.png'},
-{n:'Ryomi',e:'16 años',img:'ryomi.png',alt:'Ryomi, de cabello verde, con armadura, espada y escudo con un dragón dorado',h:'Dejó la escuela de héroes para rescatar a su hermano Gariel, raptado por la Legión.',c:'Tenaz y disciplinada. No se rinde cuando se trata de un ser querido.',p:'La tanque del grupo: bloquea, protege e interrumpe al enemigo con su espada y su escudo.',g:'Dragón de Piedra',el:'Tierra',ge:'La envuelve en un aura que reduce el daño que recibe y le devuelve algo de vida.',gi:'guardia-dragon.png'},
-{n:'Elian',e:'16 años · mitad elfo',img:'elian.png',alt:'Elian, mitad elfo de ropa morada, con su arco y su carcaj',h:'Compañero de Ryomi en la escuela de héroes. La siguió aunque ella le pidió que no lo hiciera.',c:'Divertido y leal, pero esconde un oscuro secreto.',p:'Arquero de precisión: controla la distancia con flechas de fuego, veneno y parálisis.',g:'Lobo Cósmico',el:'Sombra',ge:'Sus flechas pegan más fuerte y cada golpe es crítico.',gi:'guardia-lobo.png'}
+{n:'Tobal',e:'13 años',img:'tobal.webp',alt:'Tobal, de cabello azul y capa roja, con su espada de madera',h:'Fue abandonado en un río y quiere ser un héroe para encontrar a sus padres.',c:'Impulsivo y valiente: se lanza sin pensar.',p:'Rápido y agresivo cuerpo a cuerpo con Brote, su espada de madera, que despierta sus propias gemas.',g:'León Estelar',el:'Luz',ge:'Lo vuelve más rápido y recupera su energía de ataque al doble.',gi:'guardia-leon.webp'},
+{n:'Ryomi',e:'16 años',img:'ryomi.webp',alt:'Ryomi, de cabello verde, con armadura, espada y escudo con un dragón dorado',h:'Dejó la escuela de héroes para buscar a su hermano perdido, Gariel.',c:'Tenaz y disciplinada. No se rinde cuando se trata de un ser querido.',p:'La tanque del grupo: bloquea, protege e interrumpe al enemigo con su espada y su escudo.',g:'Dragón de Piedra',el:'Tierra',ge:'La envuelve en un aura que reduce el daño que recibe y le devuelve algo de vida.',gi:'guardia-dragon.webp'},
+{n:'Elian',e:'16 años · mitad elfo',img:'elian.webp',alt:'Elian, mitad elfo de ropa morada, con su arco y su carcaj',h:'Compañero de Ryomi en la escuela de héroes. La siguió aunque ella le pidió que no lo hiciera.',c:'Divertido y leal, pero esconde un oscuro secreto.',p:'Arquero de precisión: controla la distancia con flechas de fuego, veneno y parálisis.',g:'Lobo Cósmico',el:'Sombra',ge:'Sus flechas pegan más fuerte y cada golpe es crítico.',gi:'guardia-lobo.webp'}
 ];
 document.getElementById('heroes').innerHTML=heroes.map(x=>`<article class="heroe">
 <div class="fig"><img src="${x.img}" alt="${x.alt}" loading="lazy"></div>
@@ -691,10 +780,10 @@ document.getElementById('heroes').innerHTML=heroes.map(x=>`<article class="heroe
 <div class="guardia"><img src="${x.gi}" alt="Emblema de ${x.g}" loading="lazy"><div><b>${x.g} · ${x.el}</b><span>${x.ge}</span></div></div>
 </article>`).join('');
 const gemas=[
-{n:'Fuego',d:'Arco de Elian o escudo de Ryomi',i:'gema-fuego.png'},
-{n:'Tierra',d:'Escudo de Ryomi o arco de Elian',i:'gema-tierra.png'},
-{n:'Agua',d:'Escudo de Ryomi o arco de Elian',i:'gema-agua.png'},
-{n:'Viento',d:'Espada de madera de Tobal',i:'gema-viento.png'}
+{n:'Fuego',d:'Arco de Elian o escudo de Ryomi',i:'gema-fuego.webp'},
+{n:'Tierra',d:'Escudo de Ryomi o arco de Elian',i:'gema-tierra.webp'},
+{n:'Agua',d:'Escudo de Ryomi o arco de Elian',i:'gema-agua.webp'},
+{n:'Viento',d:'Espada de madera de Tobal',i:'gema-viento.webp'}
 ];
 document.getElementById('gemas').innerHTML=gemas.map(g=>`<div class="gema"><img src="${g.i}" alt="Gema de ${g.n}" loading="lazy"><b>Gema de ${g.n}</b>${g.d}</div>`).join('');
 const quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -713,6 +802,11 @@ const salta=f=>{if(p.a.duration)p.a.currentTime=Math.max(0,Math.min(1,f))*p.a.du
 p.bar.addEventListener('click',e=>{const r=p.bar.getBoundingClientRect();salta((e.clientX-r.left)/r.width)});
 p.bar.addEventListener('keydown',e=>{if(!p.a.duration)return;if(e.key==='ArrowRight'){p.a.currentTime=Math.min(p.a.duration,p.a.currentTime+5);e.preventDefault()}if(e.key==='ArrowLeft'){p.a.currentTime=Math.max(0,p.a.currentTime-5);e.preventDefault()}});
 });
+}
+{
+const b=document.getElementById('copiar'),a=document.getElementById('copiado'),c='novolum@gmail.com';
+const viejo=()=>{const t=document.createElement('textarea');t.value=c;t.style.cssText='position:fixed;opacity:0';document.body.append(t);t.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}t.remove();return ok};
+b.onclick=async()=>{let ok=false;try{await navigator.clipboard.writeText(c);ok=true}catch(e){ok=viejo()}a.textContent=ok?'Copiado':'Mantén presionado el correo para copiarlo'};
 }
 </script>
 </body>
